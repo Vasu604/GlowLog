@@ -9,6 +9,7 @@ process.env.BCRYPT_SALT_ROUNDS = '10';
 process.env.CORS_ORIGIN = '*';
 process.env.LOG_LEVEL = 'silent';
 process.env.APP_PUBLIC_URL = 'http://localhost:4000';
+process.env.API_SERVER_URL = 'http://localhost:4000';
 process.env.APP_ENCRYPTION_KEY = 'test-encryption-key-32-bytes-ok';
 process.env.STORAGE_DIR = './tmp/test-uploads';
 process.env.STORAGE_PROVIDER = 'local';

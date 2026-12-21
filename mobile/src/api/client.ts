@@ -1,6 +1,9 @@
 import { getSecureItem } from '../lib/secureStorage';
 
-const API_URL = process.env.EXPO_PUBLIC_API_URL ?? 'http://localhost:4000';
+const API_URL =
+  process.env.EXPO_PUBLIC_API_URL ??
+  process.env.API_SERVER_URL ??
+  'https://glowlog-api.onrender.com';
 
 export class ApiError extends Error {
   constructor(

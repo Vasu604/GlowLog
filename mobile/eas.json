@@ -17,12 +17,16 @@
         "buildType": "apk"
       },
       "env": {
-        "EXPO_PUBLIC_API_URL": "http://10.0.2.2:4000"
+        "EXPO_PUBLIC_API_URL": "https://glowlog-api.onrender.com"
       }
     },
     "production": {
       "android": {
         "buildType": "apk"
+      },
+      "env": {
+        "EXPO_PUBLIC_API_URL": "https://glowlog-api.onrender.com",
+        "API_SERVER_URL": "https://glowlog-api.onrender.com"
       }
     }
   },

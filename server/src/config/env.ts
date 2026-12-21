@@ -7,6 +7,9 @@ dotenv.config({ path: path.resolve(__dirname, '../.env') });
 dotenv.config({ path: path.resolve(process.cwd(), 'server/.env') });
 dotenv.config({ path: '/etc/secrets/.env' });
 
+if (process.env.API_SERVER_URL) {
+  process.env.APP_PUBLIC_URL = process.env.API_SERVER_URL;
+}
 if (process.env.RENDER_EXTERNAL_URL) {
   process.env.APP_PUBLIC_URL = process.env.RENDER_EXTERNAL_URL;
   process.env.NODE_ENV = process.env.NODE_ENV || 'production';
@@ -27,7 +30,8 @@ const envSchema = z.object({
   AUTH_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(20),
   UPLOAD_RATE_LIMIT_MAX: z.coerce.number().int().positive().default(30),
   LOG_LEVEL: z.enum(['fatal', 'error', 'warn', 'info', 'debug', 'trace', 'silent']).default('info'),
-  APP_PUBLIC_URL: z.string().url().default('http://localhost:4000'),
+  API_SERVER_URL: z.string().url().optional().default('https://glowlog-api.onrender.com'),
+  APP_PUBLIC_URL: z.string().url().default('https://glowlog-api.onrender.com'),
   APP_ENCRYPTION_KEY: z.string().min(16).default('dev-only-encryption-key-32b!!'),
   WEB_ORIGIN: z.string().default('http://localhost:3000'),
   STORAGE_DIR: z.string().default('./uploads'),
