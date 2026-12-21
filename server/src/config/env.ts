@@ -5,6 +5,7 @@ import { z } from 'zod';
 dotenv.config();
 dotenv.config({ path: path.resolve(__dirname, '../.env') });
 dotenv.config({ path: path.resolve(process.cwd(), 'server/.env') });
+dotenv.config({ path: '/etc/secrets/.env' });
 
 if (process.env.RENDER_EXTERNAL_URL) {
   process.env.APP_PUBLIC_URL = process.env.RENDER_EXTERNAL_URL;
