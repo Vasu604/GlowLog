@@ -1,0 +1,30 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: glowlog-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - glowlog-mongo-data:/data/db
+    environment:
+      MONGO_INITDB_DATABASE: glowlog
+
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: glowlog-server
+    restart: unless-stopped
+    ports:
+      - "4000:4000"
+    env_file:
+      - ./server/.env
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/glowlog
+      NODE_ENV: production
+    depends_on:
+      - mongo
+
+volumes:
+  glowlog-mongo-data:

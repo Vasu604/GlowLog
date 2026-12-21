@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "GlowLog",
+    "slug": "glowlog",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "glowlog",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "icon": "./assets/icon.png",
+    "splash": {
+      "backgroundColor": "#121212"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "app.glowlog.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "GlowLog uses the camera for a guided wellness selfie scan.",
+        "NSPhotoLibraryUsageDescription": "GlowLog can save progress selfies you choose to keep."
+      }
+    },
+    "android": {
+      "package": "app.glowlog.mobile",
+      "permissions": ["CAMERA", "POST_NOTIFICATIONS"]
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow GlowLog to use the camera for a guided wellness scan."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#3D5A80"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

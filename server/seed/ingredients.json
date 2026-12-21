@@ -1,0 +1,47 @@
+[
+  {
+    "inci": "fragrance",
+    "aliases": ["parfum", "perfume"],
+    "function": "scent",
+    "irritancy": "high",
+    "conflictsWith": [],
+    "note": "Contains fragrance, may irritate sensitive skin",
+    "sampleData": true
+  },
+  {
+    "inci": "retinol",
+    "aliases": ["retinyl-palmitate", "retinal"],
+    "function": "retinoid",
+    "irritancy": "moderate",
+    "conflictsWith": ["aha", "bha", "benzoyl-peroxide"],
+    "note": "Retinoid — keep to PM and patch test",
+    "sampleData": true
+  },
+  {
+    "inci": "aha",
+    "aliases": ["glycolic-acid", "lactic-acid"],
+    "function": "exfoliant",
+    "irritancy": "moderate",
+    "conflictsWith": ["retinol"],
+    "note": "AHA exfoliant — avoid stacking with retinoids the same night",
+    "sampleData": true
+  },
+  {
+    "inci": "glycerin",
+    "aliases": ["glycerol"],
+    "function": "humectant",
+    "irritancy": "low",
+    "conflictsWith": [],
+    "note": "Hydrating humectant",
+    "sampleData": true
+  },
+  {
+    "inci": "zinc-oxide",
+    "aliases": [],
+    "function": "uv-filter",
+    "irritancy": "low",
+    "conflictsWith": [],
+    "note": "Mineral UV filter",
+    "sampleData": true
+  }
+]

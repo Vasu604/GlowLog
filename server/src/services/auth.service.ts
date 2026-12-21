@@ -1,0 +1,77 @@
+import { User } from '../models/User';
+import type { LoginInput, RegisterInput } from '../schemas/auth.schema';
+import { AppError } from '../utils/AppError';
+import { hashPassword, verifyPassword } from '../utils/password';
+import { issueTokenPair, revokeRefreshToken, rotateRefreshToken, type TokenPair } from './token.service';
+
+export interface PublicUser {
+  id: string;
+  name: string;
+  email: string;
+  createdAt: string;
+}
+
+export interface AuthResult {
+  user: PublicUser;
+  tokens: TokenPair;
+}
+
+function toPublicUser(user: {
+  _id: { toString(): string };
+  name: string;
+  email: string;
+  createdAt: Date;
+}): PublicUser {
+  return {
+    id: user._id.toString(),
+    name: user.name,
+    email: user.email,
+    createdAt: user.createdAt.toISOString(),
+  };
+}
+
+export async function registerUser(
+  input: RegisterInput,
+  userAgent: string | null,
+): Promise<AuthResult> {
+  const existing = await User.findOne({ email: input.email.toLowerCase() });
+  if (existing) {
+    throw new AppError('An account with this email already exists', 409, 'CONFLICT');
+  }
+
+  const passwordHash = await hashPassword(input.password);
+  const user = await User.create({
+    name: input.name,
+    email: input.email.toLowerCase(),
+    passwordHash,
+  });
+
+  const tokens = await issueTokenPair(user._id.toString(), userAgent);
+  return { user: toPublicUser(user), tokens };
+}
+
+export async function loginUser(input: LoginInput, userAgent: string | null): Promise<AuthResult> {
+  const user = await User.findOne({ email: input.email.toLowerCase() }).select('+passwordHash');
+  if (!user) {
+    throw new AppError('Invalid email or password', 401, 'UNAUTHORIZED');
+  }
+
+  const valid = await verifyPassword(input.password, user.passwordHash);
+  if (!valid) {
+    throw new AppError('Invalid email or password', 401, 'UNAUTHORIZED');
+  }
+
+  const tokens = await issueTokenPair(user._id.toString(), userAgent);
+  return { user: toPublicUser(user), tokens };
+}
+
+export async function refreshSession(
+  refreshToken: string,
+  userAgent: string | null,
+): Promise<TokenPair> {
+  return rotateRefreshToken(refreshToken, userAgent);
+}
+
+export async function logoutSession(refreshToken: string): Promise<void> {
+  await revokeRefreshToken(refreshToken);
+}

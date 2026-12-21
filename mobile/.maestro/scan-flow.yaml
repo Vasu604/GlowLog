@@ -1,0 +1,8 @@
+appId: app.glowlog.mobile
+---
+- launchApp
+- assertVisible: "GlowLog"
+- tapOn: "Get started"
+- assertVisible: "Create account"
+- tapOn: "I already have an account"
+- assertVisible: "Welcome back"

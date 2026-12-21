@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "oatmeal-mask",
+    "name": "Oatmeal mask, 2x weekly",
+    "ingredients": ["colloidal oatmeal", "lukewarm water"],
+    "steps": ["Mix 1 tbsp oatmeal with water into a paste", "Apply a thin layer for 10 minutes", "Rinse with cool water"],
+    "warnings": ["Patch test 24h first", "Stop if redness or itching appears", "Wellness tip only, not a treatment"],
+    "concerns": ["dullness", "dehydration"],
+    "skinTypes": ["dry", "combination", "normal", "sensitive"],
+    "sampleData": true
+  },
+  {
+    "slug": "honey-humectant",
+    "name": "Honey humectant dab",
+    "ingredients": ["raw honey"],
+    "steps": ["Patch test on inner arm", "Apply a thin layer to damp skin for 8 minutes", "Rinse and moisturize"],
+    "warnings": ["Patch test 24h first", "Avoid if allergic to bee products"],
+    "concerns": ["dehydration", "dullness"],
+    "skinTypes": ["dry", "normal", "combination"],
+    "sampleData": true
+  },
+  {
+    "slug": "aloe-cool-compress",
+    "name": "Aloe vera gel, rosewater mist",
+    "ingredients": ["pure aloe gel", "rosewater"],
+    "steps": ["Patch test", "Apply a thin layer to clean skin", "Leave 10 minutes, then moisturize"],
+    "warnings": ["Patch test 24h first", "Use pure gel without added fragrance"],
+    "concerns": ["acne", "dehydration"],
+    "skinTypes": ["oily", "combination", "sensitive", "normal"],
+    "sampleData": true
+  },
+  {
+    "slug": "rice-water-rinse",
+    "name": "Rice water rinse",
+    "ingredients": ["cooled rice water"],
+    "steps": ["Patch test", "Rinse face with cooled rice water", "Follow with moisturizer"],
+    "warnings": ["Patch test 24h first", "Discard leftover rice water after 24h"],
+    "concerns": ["dullness", "dark-spots"],
+    "skinTypes": ["normal", "combination", "oily"],
+    "sampleData": true
+  },
+  {
+    "slug": "cucumber-pads",
+    "name": "Cucumber cool pads",
+    "ingredients": ["cucumber slices"],
+    "steps": ["Chill cucumber slices", "Rest on closed eyes and cheeks for 5 minutes"],
+    "warnings": ["Patch test 24h first", "Do not apply if skin is broken"],
+    "concerns": ["dullness", "fine-lines"],
+    "skinTypes": ["normal", "dry", "combination", "sensitive"],
+    "sampleData": true
+  }
+]

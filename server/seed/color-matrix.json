@@ -1,0 +1,1802 @@
+[
+  {
+    "depth": "fair",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#C97B6A",
+      "#D9897A"
+    ],
+    "blush": [
+      "#D9897A",
+      "#E8B298"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#C97B6A",
+      "#D9897A"
+    ],
+    "blush": [
+      "#D9897A",
+      "#E8B298"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#C97B6A",
+      "#D9897A"
+    ],
+    "blush": [
+      "#D9897A",
+      "#E8B298"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#C97B6A",
+      "#D9897A"
+    ],
+    "blush": [
+      "#D9897A",
+      "#E8B298"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#C97B6A",
+      "#D9897A"
+    ],
+    "blush": [
+      "#D9897A",
+      "#E8B298"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#C46B7A",
+      "#D4788A"
+    ],
+    "blush": [
+      "#D4788A",
+      "#E0A0B0"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#C46B7A",
+      "#D4788A"
+    ],
+    "blush": [
+      "#D4788A",
+      "#E0A0B0"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#C46B7A",
+      "#D4788A"
+    ],
+    "blush": [
+      "#D4788A",
+      "#E0A0B0"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#C46B7A",
+      "#D4788A"
+    ],
+    "blush": [
+      "#D4788A",
+      "#E0A0B0"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#C46B7A",
+      "#D4788A"
+    ],
+    "blush": [
+      "#D4788A",
+      "#E0A0B0"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#C98478",
+      "#D49286"
+    ],
+    "blush": [
+      "#D49286",
+      "#E2B0A4"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#C98478",
+      "#D49286"
+    ],
+    "blush": [
+      "#D49286",
+      "#E2B0A4"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#C98478",
+      "#D49286"
+    ],
+    "blush": [
+      "#D49286",
+      "#E2B0A4"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#C98478",
+      "#D49286"
+    ],
+    "blush": [
+      "#D49286",
+      "#E2B0A4"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "fair",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#C98478",
+      "#D49286"
+    ],
+    "blush": [
+      "#D49286",
+      "#E2B0A4"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#C06A52",
+      "#D07A62"
+    ],
+    "blush": [
+      "#D07A62",
+      "#E0A080"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#C06A52",
+      "#D07A62"
+    ],
+    "blush": [
+      "#D07A62",
+      "#E0A080"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#C06A52",
+      "#D07A62"
+    ],
+    "blush": [
+      "#D07A62",
+      "#E0A080"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#C06A52",
+      "#D07A62"
+    ],
+    "blush": [
+      "#D07A62",
+      "#E0A080"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#C06A52",
+      "#D07A62"
+    ],
+    "blush": [
+      "#D07A62",
+      "#E0A080"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#B85A6E",
+      "#C86A80"
+    ],
+    "blush": [
+      "#C86A80",
+      "#D898A8"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#B85A6E",
+      "#C86A80"
+    ],
+    "blush": [
+      "#C86A80",
+      "#D898A8"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#B85A6E",
+      "#C86A80"
+    ],
+    "blush": [
+      "#C86A80",
+      "#D898A8"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#B85A6E",
+      "#C86A80"
+    ],
+    "blush": [
+      "#C86A80",
+      "#D898A8"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#B85A6E",
+      "#C86A80"
+    ],
+    "blush": [
+      "#C86A80",
+      "#D898A8"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#C07068",
+      "#D08078"
+    ],
+    "blush": [
+      "#D08078",
+      "#E0A090"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#C07068",
+      "#D08078"
+    ],
+    "blush": [
+      "#D08078",
+      "#E0A090"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#C07068",
+      "#D08078"
+    ],
+    "blush": [
+      "#D08078",
+      "#E0A090"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#C07068",
+      "#D08078"
+    ],
+    "blush": [
+      "#D08078",
+      "#E0A090"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "light",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#C07068",
+      "#D08078"
+    ],
+    "blush": [
+      "#D08078",
+      "#E0A090"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#E8A07A",
+      "#D4785A"
+    ],
+    "blush": [
+      "#D4785A",
+      "#C45C4A"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#E8A07A",
+      "#D4785A"
+    ],
+    "blush": [
+      "#D4785A",
+      "#C45C4A"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#E8A07A",
+      "#D4785A"
+    ],
+    "blush": [
+      "#D4785A",
+      "#C45C4A"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#E8A07A",
+      "#D4785A"
+    ],
+    "blush": [
+      "#D4785A",
+      "#C45C4A"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#E8A07A",
+      "#D4785A"
+    ],
+    "blush": [
+      "#D4785A",
+      "#C45C4A"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#C45C6A",
+      "#B84A5C"
+    ],
+    "blush": [
+      "#B84A5C",
+      "#A84868"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#C45C6A",
+      "#B84A5C"
+    ],
+    "blush": [
+      "#B84A5C",
+      "#A84868"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#C45C6A",
+      "#B84A5C"
+    ],
+    "blush": [
+      "#B84A5C",
+      "#A84868"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#C45C6A",
+      "#B84A5C"
+    ],
+    "blush": [
+      "#B84A5C",
+      "#A84868"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#C45C6A",
+      "#B84A5C"
+    ],
+    "blush": [
+      "#B84A5C",
+      "#A84868"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#C97B6A",
+      "#B86A5A"
+    ],
+    "blush": [
+      "#B86A5A",
+      "#A85A52"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#C97B6A",
+      "#B86A5A"
+    ],
+    "blush": [
+      "#B86A5A",
+      "#A85A52"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#C97B6A",
+      "#B86A5A"
+    ],
+    "blush": [
+      "#B86A5A",
+      "#A85A52"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#C97B6A",
+      "#B86A5A"
+    ],
+    "blush": [
+      "#B86A5A",
+      "#A85A52"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "medium",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#C97B6A",
+      "#B86A5A"
+    ],
+    "blush": [
+      "#B86A5A",
+      "#A85A52"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#B85A3C",
+      "#C86A48"
+    ],
+    "blush": [
+      "#C86A48",
+      "#A84830"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#B85A3C",
+      "#C86A48"
+    ],
+    "blush": [
+      "#C86A48",
+      "#A84830"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#B85A3C",
+      "#C86A48"
+    ],
+    "blush": [
+      "#C86A48",
+      "#A84830"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#B85A3C",
+      "#C86A48"
+    ],
+    "blush": [
+      "#C86A48",
+      "#A84830"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#B85A3C",
+      "#C86A48"
+    ],
+    "blush": [
+      "#C86A48",
+      "#A84830"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#A84858",
+      "#B85868"
+    ],
+    "blush": [
+      "#B85868",
+      "#984050"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#A84858",
+      "#B85868"
+    ],
+    "blush": [
+      "#B85868",
+      "#984050"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#A84858",
+      "#B85868"
+    ],
+    "blush": [
+      "#B85868",
+      "#984050"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#A84858",
+      "#B85868"
+    ],
+    "blush": [
+      "#B85868",
+      "#984050"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#A84858",
+      "#B85868"
+    ],
+    "blush": [
+      "#B85868",
+      "#984050"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#B05848",
+      "#C06858"
+    ],
+    "blush": [
+      "#C06858",
+      "#A05040"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#B05848",
+      "#C06858"
+    ],
+    "blush": [
+      "#C06858",
+      "#A05040"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#B05848",
+      "#C06858"
+    ],
+    "blush": [
+      "#C06858",
+      "#A05040"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#B05848",
+      "#C06858"
+    ],
+    "blush": [
+      "#C06858",
+      "#A05040"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "wheatish",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#B05848",
+      "#C06858"
+    ],
+    "blush": [
+      "#C06858",
+      "#A05040"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#8B3A2A",
+      "#A04838"
+    ],
+    "blush": [
+      "#A04838",
+      "#6E2E22"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#8B3A2A",
+      "#A04838"
+    ],
+    "blush": [
+      "#A04838",
+      "#6E2E22"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#8B3A2A",
+      "#A04838"
+    ],
+    "blush": [
+      "#A04838",
+      "#6E2E22"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#8B3A2A",
+      "#A04838"
+    ],
+    "blush": [
+      "#A04838",
+      "#6E2E22"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#8B3A2A",
+      "#A04838"
+    ],
+    "blush": [
+      "#A04838",
+      "#6E2E22"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#7A3048",
+      "#8A3858"
+    ],
+    "blush": [
+      "#8A3858",
+      "#682838"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#7A3048",
+      "#8A3858"
+    ],
+    "blush": [
+      "#8A3858",
+      "#682838"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#7A3048",
+      "#8A3858"
+    ],
+    "blush": [
+      "#8A3858",
+      "#682838"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#7A3048",
+      "#8A3858"
+    ],
+    "blush": [
+      "#8A3858",
+      "#682838"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#7A3048",
+      "#8A3858"
+    ],
+    "blush": [
+      "#8A3858",
+      "#682838"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#7A3830",
+      "#8A4038"
+    ],
+    "blush": [
+      "#8A4038",
+      "#643028"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#7A3830",
+      "#8A4038"
+    ],
+    "blush": [
+      "#8A4038",
+      "#643028"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#7A3830",
+      "#8A4038"
+    ],
+    "blush": [
+      "#8A4038",
+      "#643028"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#7A3830",
+      "#8A4038"
+    ],
+    "blush": [
+      "#8A4038",
+      "#643028"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "deep",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#7A3830",
+      "#8A4038"
+    ],
+    "blush": [
+      "#8A4038",
+      "#643028"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "warm",
+    "skinType": "oily",
+    "lip": [
+      "#6A281C",
+      "#7A3024"
+    ],
+    "blush": [
+      "#7A3024",
+      "#541E16"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "warm",
+    "skinType": "dry",
+    "lip": [
+      "#6A281C",
+      "#7A3024"
+    ],
+    "blush": [
+      "#7A3024",
+      "#541E16"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "warm",
+    "skinType": "combination",
+    "lip": [
+      "#6A281C",
+      "#7A3024"
+    ],
+    "blush": [
+      "#7A3024",
+      "#541E16"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "warm",
+    "skinType": "normal",
+    "lip": [
+      "#6A281C",
+      "#7A3024"
+    ],
+    "blush": [
+      "#7A3024",
+      "#541E16"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "warm",
+    "skinType": "sensitive",
+    "lip": [
+      "#6A281C",
+      "#7A3024"
+    ],
+    "blush": [
+      "#7A3024",
+      "#541E16"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#C4A574",
+      "#8B5E3C",
+      "#E8D5B5"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "cool",
+    "skinType": "oily",
+    "lip": [
+      "#5A2438",
+      "#6A2C48"
+    ],
+    "blush": [
+      "#6A2C48",
+      "#481C2C"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "cool",
+    "skinType": "dry",
+    "lip": [
+      "#5A2438",
+      "#6A2C48"
+    ],
+    "blush": [
+      "#6A2C48",
+      "#481C2C"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "cool",
+    "skinType": "combination",
+    "lip": [
+      "#5A2438",
+      "#6A2C48"
+    ],
+    "blush": [
+      "#6A2C48",
+      "#481C2C"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "cool",
+    "skinType": "normal",
+    "lip": [
+      "#5A2438",
+      "#6A2C48"
+    ],
+    "blush": [
+      "#6A2C48",
+      "#481C2C"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "cool",
+    "skinType": "sensitive",
+    "lip": [
+      "#5A2438",
+      "#6A2C48"
+    ],
+    "blush": [
+      "#6A2C48",
+      "#481C2C"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#6B7C93",
+      "#2F3E4E",
+      "#D9E2EC"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "neutral",
+    "skinType": "oily",
+    "lip": [
+      "#5C2820",
+      "#6C3028"
+    ],
+    "blush": [
+      "#6C3028",
+      "#4A2018"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "neutral",
+    "skinType": "dry",
+    "lip": [
+      "#5C2820",
+      "#6C3028"
+    ],
+    "blush": [
+      "#6C3028",
+      "#4A2018"
+    ],
+    "foundationFinish": "dewy",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "neutral",
+    "skinType": "combination",
+    "lip": [
+      "#5C2820",
+      "#6C3028"
+    ],
+    "blush": [
+      "#6C3028",
+      "#4A2018"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "neutral",
+    "skinType": "normal",
+    "lip": [
+      "#5C2820",
+      "#6C3028"
+    ],
+    "blush": [
+      "#6C3028",
+      "#4A2018"
+    ],
+    "foundationFinish": "satin",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  },
+  {
+    "depth": "rich",
+    "undertone": "neutral",
+    "skinType": "sensitive",
+    "lip": [
+      "#5C2820",
+      "#6C3028"
+    ],
+    "blush": [
+      "#6C3028",
+      "#4A2018"
+    ],
+    "foundationFinish": "mineral",
+    "outfit": [
+      "#8A8175",
+      "#3F3A36",
+      "#E6E0D6"
+    ],
+    "sampleData": true
+  }
+]
