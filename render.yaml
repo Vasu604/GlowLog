@@ -3,7 +3,7 @@ services:
     name: glowlog-api
     runtime: node
     plan: free
-    buildCommand: npm ci && npm run build --workspace=server
+    buildCommand: NPM_CONFIG_PRODUCTION=false npm ci --include=dev && npm run build --workspace=server
     startCommand: npm run start --workspace=server
     healthCheckPath: /api/v1/health
     envVars:
