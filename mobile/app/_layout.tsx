@@ -6,6 +6,7 @@ import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { ThemeProvider, useTheme } from '../src/theme/ThemeProvider';
 import { useSession } from '../src/stores/session';
 import { flushQueue } from '../src/stores/offlineQueue';
+import { wakeApi } from '../src/api/client';
 
 const queryClient = new QueryClient();
 
@@ -15,6 +16,7 @@ function RootStack() {
 
   useEffect(() => {
     void hydrate();
+    void wakeApi();
     void flushQueue();
   }, [hydrate]);
 

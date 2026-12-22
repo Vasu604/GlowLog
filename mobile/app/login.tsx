@@ -17,6 +17,7 @@ export default function LoginScreen() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.background, padding: spacing.xl }]}>
@@ -25,6 +26,7 @@ export default function LoginScreen() {
         <TextInput
           accessibilityLabel="Email"
           autoCapitalize="none"
+          autoCorrect={false}
           keyboardType="email-address"
           placeholder="Email"
           placeholderTextColor={colors.muted}
@@ -43,22 +45,35 @@ export default function LoginScreen() {
         />
         {error ? <Text style={{ color: colors.danger }}>{error}</Text> : null}
         <Button
-          label="Log in"
+          label={busy ? 'Signing in…' : 'Log in'}
+          disabled={busy}
           onPress={() => {
+            if (!email.trim() || !password) {
+              setError('Enter your email and password.');
+              return;
+            }
+            setBusy(true);
+            setError(null);
             void (async () => {
               try {
                 const data = await api<AuthResponse>('/api/v1/auth/login', {
                   method: 'POST',
-                  body: JSON.stringify({ email, password }),
+                  body: JSON.stringify({
+                    email: email.trim().toLowerCase(),
+                    password,
+                  }),
                 });
                 await setTokens(data.tokens.accessToken, data.tokens.refreshToken);
                 router.replace('/(tabs)');
               } catch (err) {
                 setError(err instanceof Error ? err.message : 'Login failed');
+              } finally {
+                setBusy(false);
               }
             })();
           }}
         />
+        <Button label="Create an account" variant="secondary" onPress={() => router.push('/register')} />
       </KeyboardAvoidingView>
     </SafeAreaView>
   );

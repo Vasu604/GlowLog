@@ -11,6 +11,16 @@ interface AuthResponse {
   tokens: { accessToken: string; refreshToken: string };
 }
 
+function validateRegister(name: string, email: string, password: string): string | null {
+  if (!name.trim()) return 'Enter your name.';
+  if (!email.trim().includes('@')) return 'Enter a valid email address.';
+  if (password.length < 8) return 'Password must be at least 8 characters.';
+  if (!/[A-Z]/.test(password)) return 'Password must include an uppercase letter.';
+  if (!/[a-z]/.test(password)) return 'Password must include a lowercase letter.';
+  if (!/[0-9]/.test(password)) return 'Password must include a number.';
+  return null;
+}
+
 export default function RegisterScreen() {
   const { colors, spacing, radius } = useTheme();
   const setTokens = useSession((state) => state.setTokens);
@@ -18,6 +28,7 @@ export default function RegisterScreen() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
 
   return (
     <SafeAreaView style={[styles.safe, { backgroundColor: colors.background, padding: spacing.xl }]}>
@@ -34,6 +45,7 @@ export default function RegisterScreen() {
         <TextInput
           accessibilityLabel="Email"
           autoCapitalize="none"
+          autoCorrect={false}
           keyboardType="email-address"
           placeholder="Email"
           placeholderTextColor={colors.muted}
@@ -50,24 +62,42 @@ export default function RegisterScreen() {
           onChangeText={setPassword}
           style={[styles.input, { color: colors.text, backgroundColor: colors.surface, borderRadius: radius.md }]}
         />
+        <Text style={{ color: colors.muted, fontSize: 13 }}>
+          Use 8+ characters with uppercase, lowercase, and a number. Example: GlowLog1
+        </Text>
         {error ? <Text style={{ color: colors.danger }}>{error}</Text> : null}
         <Button
-          label="Continue"
+          label={busy ? 'Creating account…' : 'Continue'}
+          disabled={busy}
           onPress={() => {
+            const localError = validateRegister(name, email, password);
+            if (localError) {
+              setError(localError);
+              return;
+            }
+            setBusy(true);
+            setError(null);
             void (async () => {
               try {
                 const data = await api<AuthResponse>('/api/v1/auth/register', {
                   method: 'POST',
-                  body: JSON.stringify({ name, email, password }),
+                  body: JSON.stringify({
+                    name: name.trim(),
+                    email: email.trim().toLowerCase(),
+                    password,
+                  }),
                 });
                 await setTokens(data.tokens.accessToken, data.tokens.refreshToken);
                 router.replace('/consent');
               } catch (err) {
                 setError(err instanceof Error ? err.message : 'Registration failed');
+              } finally {
+                setBusy(false);
               }
             })();
           }}
         />
+        <Button label="I already have an account" variant="secondary" onPress={() => router.push('/login')} />
       </KeyboardAvoidingView>
     </SafeAreaView>
   );

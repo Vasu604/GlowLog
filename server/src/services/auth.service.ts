@@ -1,8 +1,12 @@
+import { env } from '../config/env';
+import { logger } from '../config/logger';
 import { User } from '../models/User';
 import type { LoginInput, RegisterInput } from '../schemas/auth.schema';
 import { AppError } from '../utils/AppError';
 import { hashPassword, verifyPassword } from '../utils/password';
 import { issueTokenPair, revokeRefreshToken, rotateRefreshToken, type TokenPair } from './token.service';
+
+const DEMO_EMAIL = 'demo@glowlog.app';
 
 export interface PublicUser {
   id: string;
@@ -74,4 +78,20 @@ export async function refreshSession(
 
 export async function logoutSession(refreshToken: string): Promise<void> {
   await revokeRefreshToken(refreshToken);
+}
+
+export async function ensureDemoUser(): Promise<void> {
+  if (env.SEED_DEMO !== 'true' || !env.SEED_DEMO_PASSWORD) {
+    return;
+  }
+  const existing = await User.findOne({ email: DEMO_EMAIL });
+  if (existing) {
+    return;
+  }
+  await User.create({
+    name: 'GlowLog Demo',
+    email: DEMO_EMAIL,
+    passwordHash: await hashPassword(env.SEED_DEMO_PASSWORD),
+  });
+  logger.info({ email: DEMO_EMAIL }, 'Demo account ready');
 }
